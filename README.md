@@ -1,9 +1,19 @@
-[![make.fun](https://make.fun/badge/owner/Andikaaja-ui/repo/black-friday-deals/competition/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun — entry is live](https://make.fun/badge/entry/Andikaaja-ui/black-friday-deals/competition/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun — built with Muse](https://make.fun/badge/built-with-muse/Andikaaja-ui/black-friday-deals/competition/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
+# black-friday-deals
 
-# Black Friday Deal Finder
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Andikaaja-ui/black-friday-deals/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Andikaaja-ui/black-friday-deals/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-Situs ini membantu Anda menemukan penawaran Black Friday dan Cyber Monday asli, yang masing-masing menampilkan toko, harga, harga biasa, dan waktu pengecekan, serta dapat dicari dan difilter agar Anda dapat membandingkan penawaran dengan cepat dan yakin bahwa penawaran tersebut benar-benar nyata.
+Black Friday deal finder — real Black Friday and Cyber Monday deals, checked by an AI agent. Each deal shows its store, sale price, usual price and check time, searchable and filterable by category, store and discount.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=tvfbjxfd&utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
 
 Built for the [make.fun bounty](https://make.fun/r/tvfbjxfd) — join with referral code tvfbjxfd.
